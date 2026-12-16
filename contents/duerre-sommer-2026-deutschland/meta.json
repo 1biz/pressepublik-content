@@ -1,0 +1,18 @@
+{
+  "title": "UFZ analysiert die regionale Dürre im Sommer 2026",
+  "category": "Wissen",
+  "description": "Der Dürremonitor des Helmholtz-Zentrums für Umweltforschung dokumentierte im Sommer 2026 besonders starke Trockenheit im Süden. Bodenfeuchte, Niederschlag und Grundwasser sind dabei verschiedene Messgrößen.",
+  "publishedAt": "2026-12-16T01:54:51Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "UFZ: Sommer-Bilanz 2026 – extreme Dürre im Süden",
+      "url": "https://www.ufz.de/index.php?de=52929"
+    },
+    {
+      "title": "Deutscher Wetterdienst: Climate Data Center",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/"
+    }
+  ],
+  "readingTime": 2
+}

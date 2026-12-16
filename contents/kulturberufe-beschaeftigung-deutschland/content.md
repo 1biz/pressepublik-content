@@ -1,0 +1,11 @@
+## Kulturarbeit reicht vom Kunsthandwerk bis zum Journalismus
+
+Kulturberufe lassen sich nicht auf Beschäftigte von Theatern, Museen oder Orchestern reduzieren. Die amtliche Abgrenzung umfasst zahlreiche Tätigkeiten – darunter Kunsthandwerk und bildende Kunst, technische Mediengestaltung, Redaktion und Journalismus sowie Veranstaltungsservice. Das Statistische Bundesamt meldete für 2024 rund 1,3 Millionen Erwerbstätige in Kulturberufen; das entsprach ungefähr drei Prozent aller Erwerbstätigen in Deutschland.
+
+Die Zahl ist keine einfache Messung der Größe einer einzelnen „Kulturbranche“. Sie beruht auf einer beruflichen Klassifikation und auf dem Mikrozensus. Damit werden Menschen nach ihrer Tätigkeit erfasst, unabhängig davon, ob sie in einer Kultureinrichtung, einem Unternehmen oder selbstständig arbeiten. Kulturberufe und kulturrelevante Wirtschaftszweige sind verwandte, aber nicht deckungsgleiche statistische Perspektiven. Wer sie vermischt, riskiert Doppelzählungen oder falsche Vergleiche.
+
+Ein markantes Strukturmerkmal ist die Selbstständigkeit: 2024 lag ihr Anteil in Kulturberufen bei rund 33 Prozent, gegenüber etwa neun Prozent über alle Berufe hinweg. Die Einkommensverteilung fällt ebenfalls auf. Rund ein Drittel der Erwerbstätigen in Kulturberufen gab ein monatliches persönliches Nettoeinkommen von weniger als 1.500 Euro an; bei allen Erwerbstätigen lag dieser Anteil bei rund einem Viertel. Diese Werte beschreiben Personen und Einkommensklassen, nicht das Haushaltseinkommen oder die gesamte wirtschaftliche Lage.
+
+Auch innerhalb des Feldes bestehen erhebliche Unterschiede. Die Selbstständigenquote war laut Destatis im Kunsthandwerk und in der bildenden Kunst besonders hoch, während Redaktion und Journalismus deutlich niedriger lagen. Solche Gruppenwerte sollten nicht auf jede einzelne Person übertragen werden. Der Mikrozensus bildet zudem keine individuellen Berufsbiografien ab.
+
+Die Beschäftigungsstatistik macht damit sichtbar, wie breit Kulturarbeit verteilt ist und wie stark ihre Erwerbsformen variieren. Sie kann eine Grundlage für kultur- und arbeitsmarktpolitische Debatten liefern, beantwortet aber nicht allein, welche Förderung angemessen ist oder wie sich die Lage künftig entwickelt. Dafür sind weitere, regelmäßig erhobene Daten und klare Definitionen nötig.

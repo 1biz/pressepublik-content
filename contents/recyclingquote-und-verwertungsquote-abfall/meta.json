@@ -1,0 +1,18 @@
+{
+  "title": "Recyclingquote und Verwertungsquote sind nicht dasselbe",
+  "category": "Wissen",
+  "description": "2024 wurden knapp 82 Prozent der erzeugten Abfälle verwertet. Bei Siedlungsabfällen lag die Recyclingquote bei 68 Prozent – unterschiedliche Kennzahlen für unterschiedliche Gruppen.",
+  "publishedAt": "2026-12-16T01:54:51Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "Verwertungsquoten der wichtigsten Abfallarten – Umweltbundesamt",
+      "url": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/ressourcen-abfall/verwertungsquoten-der-wichtigsten-abfallarten"
+    },
+    {
+      "title": "Aufkommen, Beseitigung und Verwertung von Abfällen 2024 – Umweltbundesamt/Destatis",
+      "url": "https://www.umweltbundesamt.de/system/files/medien/384/bilder/dateien/3_Tab_Verwertung_2026-10-29.pdf"
+    }
+  ],
+  "readingTime": 1
+}
