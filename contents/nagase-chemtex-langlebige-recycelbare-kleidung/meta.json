@@ -1,7 +1,7 @@
 {
   "title": "Nagase ChemteX entwickelt neue Technologie für langlebige und recycelbare Kleidung in der Kreislaufwirtschaft",
   "category": "Wissen",
-  "description": "Nagase ChemteX meldet ein Verfahren, das den Waschverschleiß von Kleidung verringern und eine spätere Ablösung der Beschichtung fürs Recycling ermöglichen soll.",
+  "description": "Die Technologie beugt dem Faserverschleiß vor und ebnet durch leichte Ablösbarkeit der Beschichtung den Weg zu einer Kreislaufgesellschaft.",
   "publishedAt": "2026-12-16T12:53:18Z",
   "draft": false,
   "sources": [
@@ -14,8 +14,9 @@
       "url": "https://www.presseportal.co.uk/nagase-chemtex-entwickelt-neue-technologie-fuer-langlebige-und-recycelbare-kleidung-in-der-kreislaufwirtschaft.html"
     }
   ],
+  "hideSources": true,
   "readingTime": 3,
   "featuredImage": "https://mix.fs.kg/i/f47806d7/Nagase_ChemteX_Corporation_Pic1.jpg",
-  "featuredImageAlt": "Nagase ChemteX Corporation – Unternehmensbild zur Technologie für langlebige und recycelbare Kleidung",
-  "featuredImageCaption": "Die Technologie soll den Faserabrieb beim Waschen verringern und das Recycling erleichtern. Bild: Nagase ChemteX Corporation."
+  "featuredImageAlt": "Nagase ChemteX Corporation",
+  "featuredImageCaption": ""
 }
