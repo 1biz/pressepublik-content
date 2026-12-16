@@ -1,4 +1,8 @@
-MISUMI Group Inc. hat seinen Integrated Report 2026 veröffentlicht. Das Unternehmen datiert die Publikation auf den 29. Oktober 2026. Der Bericht stellt die aktuelle Ausrichtung des Konzerns, seine strategischen Prioritäten und seinen Umgang mit Fragen der Unternehmensführung dar. Die folgende Übersicht fasst die vom Unternehmen hervorgehobenen Inhalte zusammen.
+MISUMI Group Inc. (Head Office: Chiyoda-ku, Tokyo; Representative Director and President: Arata Shimizu) announced today that it published Integrated Report 2026 on October 29, 2026.
+
+In the report, Arata Shimizu, who assumed the role of President in April, redefines MISUMI’s role as “Driving Monozukuri Innovation—MISUMI Transforming Monozukuri” and explains the direction in which the Company is heading and the thinking behind this statement. The report also significantly expands disclosure on MISUMI’s three growth strategies, AI and digital transformation strategy, human capital, governance, and other areas, providing readers with a clear picture of MISUMI today.
+
+MISUMI will use this report as a starting point for dialogue with its stakeholders and will continue working to sustainably enhance corporate value through transparent disclosure and proactive engagement.
 
 ![Integrated Report 2026](https://ik.imagekit.io/prwire/Integrated%20Report%202026.jpg)
 
@@ -6,37 +10,45 @@ MISUMI Group Inc. hat seinen Integrated Report 2026 veröffentlicht. Das Unterne
 
 ## ■ Overview of Integrated Report 2026
 
-**Veröffentlichungsdatum**  
-29. Oktober 2026
+**Publication Date**  
+October 29, 2026
 
-**Drei Schwerpunkte**
+**Three Highlights**
 
-1. **Botschaft des Präsidenten: Ein neues Managementteam übernimmt die Führung**
+1. **President’s Message: A New Management Team Takes the Helm**
 
-   Arata Shimizu, der im April 2026 das Amt des Präsidenten übernahm, beschreibt MISUMIs Rolle im Zeitalter von KI und Monozukuri mit dem Leitgedanken „Driving Monozukuri Innovation—MISUMI Transforming Monozukuri“. Er erläutert die dahinterstehende Idee und MISUMIs Anspruch, die Fertigung durch die Verbindung digitaler und physischer Kompetenzen weiterzuentwickeln. Auch der Einleitungsteil des Berichts wurde neu gestaltet und soll einen klaren Überblick über die aktuelle Position des Unternehmens geben.
+   Arata Shimizu, who assumed the role of President in April 2026, redefines MISUMI’s role in the age of AI × Monozukuri as “Driving Monozukuri Innovation—MISUMI Transforming Monozukuri.” He explains the thinking behind this statement and MISUMI’s aim to advance Monozukuri through both digital and physical capabilities. The Introduction section has also been redesigned to provide a clear and accessible overview of where MISUMI stands today.
 
-2. **Sonderthema: Drei Wachstumsstrategien**
+2. **Special Feature: Three Growth Strategies**
 
-   Der Bericht stellt die drei Strategien „Global Expansion“, „Digital MODEL Shift“ und „Entry into Growth Industries“ vor. Sie sollen Marktchancen erschließen und nachhaltiges Wachstum fördern. MISUMI beschreibt dazu Initiativen und deren Fortschritt auf operativer Ebene.
+   The report explains how MISUMI’s three growth strategies, “Global Expansion,” “Digital MODEL Shift,” and “Entry into Growth Industries,” are designed to capture market opportunities and drive sustainable growth. It also presents actual initiatives and progress at the operational level.
 
-3. **Vielfältige Fähigkeiten**
+3. **Diverse Capabilities**
 
-   MISUMI fasst sechs Kapitalarten unter der Bezeichnung „Capabilities Supporting the Enhancement of Corporate Value“ zusammen. Der Abschnitt zum intellektuellen Kapital behandelt die Digitalisierungs- und KI-Strategie. Beim Humankapital geht es um den Aufbau einer Organisation, die Vielfalt als Stärke nutzt; dazu gehört auch ein Gespräch über die Förderung von Frauen im Unternehmen. Im Kapitel zur Unternehmensführung erläutern drei Direktoren das Verfahren zur Ernennung und Abberufung des Präsidenten sowie Maßnahmen zur Stärkung der Wirksamkeit des Verwaltungsrats.
+   MISUMI has organized its six forms of capital as “Capabilities Supporting the Enhancement of Corporate Value.” The Intellectual Capital section presents MISUMI’s DX and AI strategy, while the Human Capital section introduces the Company’s efforts to build an organization that turns diversity into strength, including a three-way discussion on advancing women in the workplace. In the Management Foundation section, a three-way discussion among directors explains MISUMI’s framework for the appointment and dismissal of the President and its efforts to enhance the effectiveness of the Board of Directors.
 
-Der Bericht enthält außerdem die Teile Einführung, Managementbotschaften, Wertschöpfung, Wachstumsstrategien, Fähigkeiten und Ergebnisse, Unternehmensführung sowie Daten.
+**Contents**
 
-**Bericht herunterladen**
+- Introduction
+- Management Messages
+- Value Creation Story
+- Special Feature: Growth Strategies
+- Capabilities and Outcomes
+- Management Foundation
+- Data
 
-- [Englische Fassung: Integrated Report / Annual Report | MISUMI Group Inc.](https://www.misumi.co.jp/english/ir/library/annual_report)
-- [Japanische Fassung: 統合報告書／アニュアルレポート | 株式会社ミスミグループ本社](https://www.misumi.co.jp/ir/library/annual_report)
+**Download**
 
-## ■ Über MISUMI
+- [English: Integrated Report / Annual Report | MISUMI Group Inc.](https://www.misumi.co.jp/english/ir/library/annual_report)
+- [Japanese: 統合報告書／アニュアルレポート | 株式会社ミスミグループ本社](https://www.misumi.co.jp/ir/library/annual_report)
 
-MISUMI stellt nach eigenen Angaben weltweit mehr als 40 Millionen Produkte über den elektronischen Handel her und vertreibt sie. Das Angebot reicht von mechanischen Komponenten für Fertigungsstandorte bis zu Werkzeugen und Verbrauchsmaterialien. Darüber hinaus entwickelt das Unternehmen digitale Fertigungsdienste, die IT und künstliche Intelligenz nutzen sollen, um den Zeitaufwand seiner Kunden zu verringern.
+## ■ About MISUMI
 
-**Medienkontakt**  
-Corporate Relations Department, MISUMI Group Inc.  
-Ansprechpartner: T. Shoda und Y. Imano  
-[E-Mail: pr@misumi.co.jp](mailto:pr@misumi.co.jp) · Telefon: +81-3-6777-7502
+MISUMI manufactures and sells more than 40 million products globally via e-Commerce, ranging from mechanical components required at Monozukuri sites to tools and consumables. The Company also develops digital manufacturing services leveraging IT and AI to enhance Customer’s Time Value.
 
-Die genannten Strategien und Ziele sind die Darstellung des Unternehmens im Bericht; ihre Veröffentlichung ist für sich genommen kein Nachweis dafür, dass die angestrebten Ergebnisse bereits erreicht wurden.
+**Media Inquiries**  
+Corporate Relations Department  
+MISUMI Group Inc.  
+Contacts: T. Shoda and Y. Imano  
+[E-mail: pr@misumi.co.jp](mailto:pr@misumi.co.jp)  
+Tel: +81-3-6777-7502
