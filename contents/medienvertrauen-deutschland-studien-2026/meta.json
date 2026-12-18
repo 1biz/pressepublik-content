@@ -1,0 +1,25 @@
+{
+  "title": "Medienvertrauen in Deutschland: Zwei Studien, zwei unterschiedliche Messpunkte",
+  "category": "Medien",
+  "description": "Reuters Institute und Medienanstalten untersuchen Vertrauen und Informationsverhalten. Ihre Ergebnisse ergänzen sich, sind wegen unterschiedlicher Fragen aber nicht direkt vergleichbar.",
+  "publishedAt": "2026-12-18T06:28:39Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "Reuters Institute: Digital News Report 2026 – Deutschland",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/germany"
+    },
+    {
+      "title": "Die Medienanstalten: Info-Monitor 2026",
+      "url": "https://www.die-medienanstalten.de/forschung/info-monitor-2026/"
+    },
+    {
+      "title": "Leibniz-Institut für Medienforschung: Digital News Report 2026",
+      "url": "https://newws.leibniz-hbi.de/hbi-projects/reuters-institute-digital-news-report/"
+    }
+  ],
+  "readingTime": 2,
+  "featuredImage": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1600&q=80",
+  "featuredImageAlt": "Zeitungen und Nachrichtenmaterial als Symbolbild für Medien und Information",
+  "featuredImageCaption": "Symbolbild (Unsplash)"
+}
