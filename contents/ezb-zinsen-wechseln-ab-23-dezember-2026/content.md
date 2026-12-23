@@ -1,0 +1,13 @@
+Die höheren Leitzinsen der Europäischen Zentralbank (EZB) gelten seit heute, dem 23. Dezember. Der EZB-Rat hatte am 17. Dezember beschlossen, die drei zentralen Zinssätze um jeweils 0,25 Prozentpunkte anzuheben. Der Einlagensatz liegt nun bei 2,75 Prozent, der Satz für Hauptrefinanzierungsgeschäfte bei 2,90 Prozent und der Spitzenrefinanzierungssatz bei 3,15 Prozent. Die EZB begründet den Schritt mit dem Ziel, den Preisdruck durch höhere Energiepreise einzudämmen und längerfristige Inflationserwartungen zu verankern.
+
+## Was die Entscheidung für Kredite und Ersparnisse bedeutet
+
+Der Einlagensatz ist der Zins, den Banken für Guthaben bei der Zentralbank erhalten. Er beeinflusst die Konditionen am Geldmarkt und wirkt mittelbar auf Bankeinlagen, Unternehmenskredite und private Finanzierungen. Eine Zinserhöhung kann Kredite verteuern und zugleich den Spielraum für bessere Sparzinsen eröffnen. Wie schnell und vollständig Banken die Veränderung an ihre Kundinnen und Kunden weitergeben, hängt jedoch von Wettbewerb, Laufzeit und individuellen Vertragsbedingungen ab. Der Leitzins ist deshalb keine direkte Vorgabe für einen bestimmten Kredit- oder Sparzins.
+
+Die EZB verweist auf anhaltend höhere Energiepreise und die Gefahr, dass diese über die Zeit auch weitere Preise beeinflussen. Zugleich betont der Rat, dass künftige Entscheidungen von der Entwicklung der Inflation, den eingehenden Wirtschafts- und Finanzdaten sowie der geldpolitischen Wirkung abhängen. Einen festen Zinspfad für die kommenden Sitzungen legte er nicht fest.
+
+## Einordnung: Wirkung entfaltet sich schrittweise
+
+Die Zinssätze der Zentralbank greifen nicht mit einem einzigen Schritt in alle Verträge ein. Bei variabel verzinsten Krediten können Änderungen schneller spürbar werden; bei Festzinsverträgen gelten zunächst die vereinbarten Konditionen. Auch Sparangebote werden von Banken eigenständig festgelegt. Für Haushalte und Unternehmen lohnt sich daher ein Blick auf die konkrete Vertragslaufzeit und die effektiven Konditionen, statt aus der EZB-Entscheidung allein eine unmittelbare Änderung abzuleiten.
+
+Die Associated Press berichtet ebenfalls von der Erhöhung um einen Viertelprozentpunkt und beschreibt den Zusammenhang zwischen höheren Finanzierungskosten und der Eindämmung der Nachfrage. Die EZB erklärt, sie werde ihre Instrumente bei Bedarf anpassen, um mittelfristig eine Stabilisierung der Inflation bei ihrem Zielwert von zwei Prozent zu erreichen. Ob weitere Erhöhungen folgen, ist damit nicht vorweggenommen.
